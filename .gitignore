@@ -1,0 +1,21 @@
+# Python
+*.py[cod]
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Parameter checkpoints written by the training loops in the notebooks
+*.pkl
+
+# CIFAR-10 in Fuel's HDF5 format, created by `make data`
+/data/
+
+# Theano compile cache and container home, created by the Makefile
+/.cache/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
