@@ -27,7 +27,7 @@ help: ## Show available targets
 build: ## Build the Docker image (Python 2.7, Theano, Lasagne, Fuel, Jupyter)
 	$(DOCKER) build --platform $(PLATFORM) -t $(IMAGE) .
 
-data: $(DATASET) ## Download CIFAR-10 (163 MB) and convert it to Fuel's HDF5 format
+data: $(DATASET) ## Download CIFAR-10 (170 MB) and convert it to Fuel's HDF5 format
 
 $(DATASET): | build
 	mkdir -p $(DATA_DIR) $(CACHE)/home
